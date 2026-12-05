@@ -56,4 +56,4 @@ collection: portfolio
 - **Languages:** C, C++, CUDA, OpenMP, Python, Java, Spring, SQL, RISC-V Assembly
 - **Software stack:** *Agent frameworks* (mini-SWE-agent, smolagents, OpenAI Codex agent, Terminus 2), *Container environments* (Docker), *Storage systems* (MongoDB), *RPC middleware* (gRPC)
 - **Hardware:** CPUs, GPUs, FPGAs, STM32 microcontrollers, Raspberry Pi
-- **Benchmarks:** SWE-Bench, DABStep, Terminal-Bench
+- **Benchmarks:** SWE-Bench, DABStep, Terminal-Bench, GAIA, ADEBench
