@@ -4,31 +4,15 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+<h2>Papers</h2>
 
-
-{% include base_path %}
-
-<p>Coming soon...</p>
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
+<ol reversed>
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    <li>
+      {{ post.authors }}{% if post.date %}. ({{ post.date | date: "%B %Y" }}){% endif %}.
+      &quot;{{ post.title | escape }}&quot;. <i>{{ post.venue | escape }}</i>.
+      {% if post.paper_url %}Paper: <a href="{{ post.paper_url | relative_url }}" target="_blank" rel="noopener noreferrer">[PDF]</a>.{% endif %}
+      {% if post.presentation_url %}Presentation: <a href="{{ post.presentation_url | relative_url }}" target="_blank" rel="noopener noreferrer">[PDF]</a>.{% endif %}
+    </li>
   {% endfor %}
-{% endif %}
-
-
+</ol>

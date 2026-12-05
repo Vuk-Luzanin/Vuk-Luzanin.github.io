@@ -16,5 +16,5 @@ I am Vuk Luzanin, a PhD student in Computer Science at the University of Texas a
 My research interests are in computer architecture and systems for AI:
 
 - Power, energy, and thermal efficiency of cloud and datacenter environments
-- Hardware-software co-design and computer architecture (RISC-V, AI accelerators) for power-efficient AI workloads
+- Hardware-software co-design for power-efficient AI workloads
 - Parallel systems and high-performance computing for scalable, efficient AI workloads
