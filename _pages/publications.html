@@ -5,14 +5,4 @@ permalink: /publications/
 author_profile: true
 ---
 <h2>Papers</h2>
-
-<ol reversed>
-  {% for post in site.publications reversed %}
-    <li>
-      {{ post.authors }}{% if post.date %}. ({{ post.date | date: "%B %Y" }}){% endif %}.
-      &quot;{{ post.title | escape }}&quot;. <i>{{ post.venue | escape }}</i>.
-      {% if post.paper_url %}Paper: <a href="{{ post.paper_url | relative_url }}" target="_blank" rel="noopener noreferrer">[PDF]</a>.{% endif %}
-      {% if post.presentation_url %}Presentation: <a href="{{ post.presentation_url | relative_url }}" target="_blank" rel="noopener noreferrer">[PDF]</a>.{% endif %}
-    </li>
-  {% endfor %}
-</ol>
+<p>Coming soon...</p>
